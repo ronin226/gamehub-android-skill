@@ -1,0 +1,8 @@
+{
+  "name": "gamehub-android",
+  "version": "0.1.0",
+  "description": "Diagnose and fix Steam/PC games in GameHub on Android over adb: logs, black screens, missing DLC, performance tuning, community posts.",
+  "author": { "name": "ronin226" },
+  "repository": "https://github.com/ronin226/gamehub-android-skill",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "gamehub-android-skill",
+  "owner": { "name": "ronin226" },
+  "plugins": [
+    {
+      "name": "gamehub-android",
+      "source": "./",
+      "description": "Diagnose and fix Steam/PC games in GameHub on Android over adb."
+    }
+  ]
+}
